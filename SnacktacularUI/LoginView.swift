@@ -3,7 +3,6 @@
 //  SnacktacularUI
 //
 //  Created by Louise Verbeke on 25/03/2026.
-//
 
 import SwiftUI
 import Firebase
@@ -19,6 +18,7 @@ struct LoginView: View {
     @State private var showingAlert = false
     @State private var alertMessage = ""
     @State private var buttonDisabled = true
+    @State private var presentSheet = false
     @FocusState private var focusField: Field?
     
     var body: some View {
@@ -45,27 +45,29 @@ struct LoginView: View {
                     .submitLabel(.done)
                     .focused($focusField, equals: .password)
                     .onSubmit {
-                        focusField = nil // nill will dismiss the keyboard
+                        focusField = nil // nil will dismiss the keyboard
                     }
-                .onChange(of: password) {
-                    enableButtons()
-                }
+                    .onChange(of: password) {
+                        enableButtons()
+                    }
             }
             .textFieldStyle(.roundedBorder)
             .overlay {
                 RoundedRectangle(cornerRadius: 5)
                     .stroke(.gray.opacity(0.5), lineWidth: 2)
             }
+            
             HStack {
                 Button("Sign Up") {
                     register()
                 }
+                .padding(.leading)
+                
+                Button("Log In") {
+                    login()
+                }
                 .padding(.trailing)
                 
-                    Button("log In") {
-                        login()
-                    }
-                    .padding(.leading)
             }
             .buttonStyle(.borderedProminent)
             .tint(.snack)
@@ -76,6 +78,15 @@ struct LoginView: View {
         .padding()
         .alert(alertMessage, isPresented: $showingAlert) {
             Button("OK", role: .cancel) { }
+        }
+        .onAppear {
+            if Auth.auth().currentUser != nil { // if we're logged in...
+                print("🪵 Log in successful!")
+                presentSheet = true
+            }
+        }
+        .fullScreenCover(isPresented: $presentSheet) {
+            ListView()
         }
     }
     
@@ -88,12 +99,12 @@ struct LoginView: View {
     func register() {
         Auth.auth().createUser(withEmail: email, password: password) { result, error in
             if let error = error {
-                print("😡SIGNUP ERROR: \(error.localizedDescription)")
-                alertMessage = "LOGIN ERROR: \(error.localizedDescription)"
+                print("😡 SIGNUP ERROR: \(error.localizedDescription)")
+                alertMessage = "😡 LOGIN ERROR: \(error.localizedDescription)"
                 showingAlert = true
             } else {
                 print("😎 Registration success!")
-                //TODO: load listview
+                presentSheet = true
             }
         }
     }
@@ -101,12 +112,12 @@ struct LoginView: View {
     func login() {
         Auth.auth().signIn(withEmail: email, password: password) { result, error in
             if let error = error {
-                print("😡LOGIN ERROR: \(error.localizedDescription)")
-                alertMessage = "LOGIN ERROR: \(error.localizedDescription)"
+                print("😡 LOGIN ERROR: \(error.localizedDescription)")
+                alertMessage = "😡 LOGIN ERROR: \(error.localizedDescription)"
                 showingAlert = true
             } else {
                 print("🪵 Login success!")
-                //TODO: load listview
+                presentSheet = true
             }
         }
     }

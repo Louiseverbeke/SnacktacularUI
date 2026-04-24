@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Bucket
+   uuid = "B9BEBC52-4C34-4360-BE91-93F675A8E180"
+   type = "1"
+   version = "2.0">
+   <Breakpoints>
+      <BreakpointProxy
+         BreakpointExtensionID = "Xcode.Breakpoint.AddressBreakpoint">
+         <BreakpointContent
+            uuid = "2EBD22B7-947D-44F4-8BFD-43C429980825"
+            shouldBeEnabled = "Yes"
+            ignoreCount = "0"
+            continueAfterRunningActions = "No"
+            symbolName = "*0x19766055c">
+            <Locations>
+               <Location
+                  uuid = "2EBD22B7-947D-44F4-8BFD-43C429980825 - 287c2352510964fa"
+                  shouldBeEnabled = "Yes"
+                  ignoreCount = "0"
+                  continueAfterRunningActions = "No"
+                  symbolName = "std::__1::pair&lt;swift::HashMapElementWrapper&lt;swift::GenericCacheEntry&gt;*, unsigned int&gt; swift::ConcurrentReadableHashMap&lt;swift::HashMapElementWrapper&lt;swift::GenericCacheEntry&gt;, swift::Mutex&gt;::find&lt;swift::MetadataCacheKey&gt;(swift::MetadataCacheKey const&amp;, swift::ConcurrentReadableHashMap&lt;swift::HashMapElementWrapper&lt;swift::GenericCacheEntry&gt;, swift::Mutex&gt;::IndexStorage, unsigned long, swift::HashMapElementWrapper&lt;swift::GenericCacheEntry&gt;*)"
+                  moduleName = "libswiftCore.dylib"
+                  usesParentBreakpointCondition = "Yes">
+               </Location>
+            </Locations>
+         </BreakpointContent>
+      </BreakpointProxy>
+   </Breakpoints>
+</Bucket>

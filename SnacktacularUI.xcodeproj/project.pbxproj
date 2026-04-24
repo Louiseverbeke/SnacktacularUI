@@ -7,35 +7,45 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B680BCE82F7848E300144B7B /* Spot.swift in Sources */ = {isa = PBXBuildFile; fileRef = B680BCE72F7848E300144B7B /* Spot.swift */; };
+		B680BCEA2F78500500144B7B /* SpotDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B680BCE92F78500500144B7B /* SpotDetailView.swift */; };
+		B680BCEC2F7855D700144B7B /* SpotViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B680BCEB2F7855D700144B7B /* SpotViewModel.swift */; };
+		B6A3D80C2F9B0CFE00F6DE8A /* PhotoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D80B2F9B0CFE00F6DE8A /* PhotoView.swift */; };
+		B6A3D80E2F9B21BB00F6DE8A /* Photo.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D80D2F9B21BB00F6DE8A /* Photo.swift */; };
+		B6A3D8102F9B222200F6DE8A /* PhotoViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D80F2F9B222200F6DE8A /* PhotoViewModel.swift */; };
+		B6A3D8122F9B377800F6DE8A /* LocationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D8112F9B377800F6DE8A /* LocationManager.swift */; };
+		B6A3D8142F9B388200F6DE8A /* Place.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D8132F9B388200F6DE8A /* Place.swift */; };
+		B6A3D8162F9B38FA00F6DE8A /* PlaceLookupViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D8152F9B38FA00F6DE8A /* PlaceLookupViewModel.swift */; };
+		B6A3D8182F9B395400F6DE8A /* PlaceLookupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A3D8172F9B395400F6DE8A /* PlaceLookupView.swift */; };
 		B6FCB4312F74AE19007E8E2D /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = B6FCB4302F74AE19007E8E2D /* FirebaseAuth */; };
 		B6FCB4332F74AE19007E8E2D /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = B6FCB4322F74AE19007E8E2D /* FirebaseFirestore */; };
 		B6FCB4352F74AE19007E8E2D /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = B6FCB4342F74AE19007E8E2D /* FirebaseStorage */; };
+		B6FCB43E2F773686007E8E2D /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FCB43B2F773686007E8E2D /* LoginView.swift */; };
+		B6FCB43F2F773686007E8E2D /* SnacktacularUIApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FCB43C2F773686007E8E2D /* SnacktacularUIApp.swift */; };
+		B6FCB4402F773686007E8E2D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = B6FCB4382F773686007E8E2D /* Assets.xcassets */; };
+		B6FCB4412F773686007E8E2D /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = B6FCB4392F773686007E8E2D /* GoogleService-Info.plist */; };
+		B6FCB4442F77374A007E8E2D /* ListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6FCB4432F77374A007E8E2D /* ListView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		B680BCE72F7848E300144B7B /* Spot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Spot.swift; sourceTree = "<group>"; };
+		B680BCE92F78500500144B7B /* SpotDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotDetailView.swift; sourceTree = "<group>"; };
+		B680BCEB2F7855D700144B7B /* SpotViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotViewModel.swift; sourceTree = "<group>"; };
+		B6A3D80B2F9B0CFE00F6DE8A /* PhotoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoView.swift; sourceTree = "<group>"; };
+		B6A3D80D2F9B21BB00F6DE8A /* Photo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Photo.swift; sourceTree = "<group>"; };
+		B6A3D80F2F9B222200F6DE8A /* PhotoViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhotoViewModel.swift; sourceTree = "<group>"; };
+		B6A3D8112F9B377800F6DE8A /* LocationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationManager.swift; sourceTree = "<group>"; };
+		B6A3D8132F9B388200F6DE8A /* Place.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Place.swift; sourceTree = "<group>"; };
+		B6A3D8152F9B38FA00F6DE8A /* PlaceLookupViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceLookupViewModel.swift; sourceTree = "<group>"; };
+		B6A3D8172F9B395400F6DE8A /* PlaceLookupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaceLookupView.swift; sourceTree = "<group>"; };
 		B6FCB41F2F74A808007E8E2D /* SnacktacularUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SnacktacularUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B6FCB4382F773686007E8E2D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		B6FCB4392F773686007E8E2D /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		B6FCB43A2F773686007E8E2D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B6FCB43B2F773686007E8E2D /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		B6FCB43C2F773686007E8E2D /* SnacktacularUIApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SnacktacularUIApp.swift; sourceTree = "<group>"; };
+		B6FCB4432F77374A007E8E2D /* ListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		B6FCB42E2F74AB06007E8E2D /* Exceptions for "SnacktacularUI" folder in "SnacktacularUI" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = B6FCB41E2F74A808007E8E2D /* SnacktacularUI */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		B6FCB4212F74A808007E8E2D /* SnacktacularUI */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				B6FCB42E2F74AB06007E8E2D /* Exceptions for "SnacktacularUI" folder in "SnacktacularUI" target */,
-			);
-			path = SnacktacularUI;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		B6FCB41C2F74A808007E8E2D /* Frameworks */ = {
@@ -54,7 +64,7 @@
 		B6FCB4162F74A808007E8E2D = {
 			isa = PBXGroup;
 			children = (
-				B6FCB4212F74A808007E8E2D /* SnacktacularUI */,
+				B6FCB43D2F773686007E8E2D /* SnacktacularUI */,
 				B6FCB4202F74A808007E8E2D /* Products */,
 			);
 			sourceTree = "<group>";
@@ -65,6 +75,29 @@
 				B6FCB41F2F74A808007E8E2D /* SnacktacularUI.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		B6FCB43D2F773686007E8E2D /* SnacktacularUI */ = {
+			isa = PBXGroup;
+			children = (
+				B6FCB43C2F773686007E8E2D /* SnacktacularUIApp.swift */,
+				B6A3D8152F9B38FA00F6DE8A /* PlaceLookupViewModel.swift */,
+				B6A3D8172F9B395400F6DE8A /* PlaceLookupView.swift */,
+				B6A3D8132F9B388200F6DE8A /* Place.swift */,
+				B680BCE72F7848E300144B7B /* Spot.swift */,
+				B6A3D8112F9B377800F6DE8A /* LocationManager.swift */,
+				B680BCEB2F7855D700144B7B /* SpotViewModel.swift */,
+				B6A3D80F2F9B222200F6DE8A /* PhotoViewModel.swift */,
+				B6FCB43B2F773686007E8E2D /* LoginView.swift */,
+				B6FCB4432F77374A007E8E2D /* ListView.swift */,
+				B680BCE92F78500500144B7B /* SpotDetailView.swift */,
+				B6A3D80D2F9B21BB00F6DE8A /* Photo.swift */,
+				B6A3D80B2F9B0CFE00F6DE8A /* PhotoView.swift */,
+				B6FCB4382F773686007E8E2D /* Assets.xcassets */,
+				B6FCB4392F773686007E8E2D /* GoogleService-Info.plist */,
+				B6FCB43A2F773686007E8E2D /* Info.plist */,
+			);
+			path = SnacktacularUI;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -81,9 +114,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				B6FCB4212F74A808007E8E2D /* SnacktacularUI */,
 			);
 			name = SnacktacularUI;
 			packageProductDependencies = (
@@ -137,6 +167,8 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B6FCB4402F773686007E8E2D /* Assets.xcassets in Resources */,
+				B6FCB4412F773686007E8E2D /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -147,6 +179,19 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				B6A3D80E2F9B21BB00F6DE8A /* Photo.swift in Sources */,
+				B680BCEA2F78500500144B7B /* SpotDetailView.swift in Sources */,
+				B6A3D8122F9B377800F6DE8A /* LocationManager.swift in Sources */,
+				B6FCB43E2F773686007E8E2D /* LoginView.swift in Sources */,
+				B6A3D8162F9B38FA00F6DE8A /* PlaceLookupViewModel.swift in Sources */,
+				B6A3D80C2F9B0CFE00F6DE8A /* PhotoView.swift in Sources */,
+				B6A3D8102F9B222200F6DE8A /* PhotoViewModel.swift in Sources */,
+				B680BCEC2F7855D700144B7B /* SpotViewModel.swift in Sources */,
+				B6FCB43F2F773686007E8E2D /* SnacktacularUIApp.swift in Sources */,
+				B6FCB4442F77374A007E8E2D /* ListView.swift in Sources */,
+				B6A3D8182F9B395400F6DE8A /* PlaceLookupView.swift in Sources */,
+				B6A3D8142F9B388200F6DE8A /* Place.swift in Sources */,
+				B680BCE82F7848E300144B7B /* Spot.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -285,6 +330,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SnacktacularUI/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app requires the use of the device location";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -317,6 +363,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = SnacktacularUI/Info.plist;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "This app requires the use of the device location";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
